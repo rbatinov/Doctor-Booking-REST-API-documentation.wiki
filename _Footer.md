@@ -1,2 +1,1 @@
-***
-# Documentation & Project created by Eng. R. Batinov
+# Documentation & Project created by [Eng. R. Batinov](https://radoslav-batinov.bss.design/index.html)
