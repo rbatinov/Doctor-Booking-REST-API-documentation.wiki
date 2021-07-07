@@ -1,0 +1,13 @@
+# Welcome to the Doctor-Booking-REST-API-documentation wiki!
+
+This is simple documentation for my Doctor Booking System REST API.  
+It is part of the Doctor Booking System, a project from my studying for a **master's degree at the Technical University of Sofia, branch Plovdiv**.  
+
+You can check more about the Doctor Booking System here: https://radoslav-batinov.bss.design/Projects/Doctor-Booking.html  
+
+## Documentation API Links
+**Online Documentation:** https://rbatinov.github.io/doctor-booking-rest-api/  
+**Postman Documentation:** https://documenter.getpostman.com/view/13413610/TVmQcvQb#8a682fe2-1dbb-4e25-9f5a-4e3cfbf99b8f  
+**More About Project:** https://radoslav-batinov.bss.design/Projects/Doctor-Booking-REST-API.html  
+
+![alt text](https://radoslav-batinov.bss.design/assets/img/Projects/Doctor-Booking-REST-API/Doctor-Booking-REST-API-Landing.jpg?h=e8dfdeb650b22cf28eb1b695457d4a11)
